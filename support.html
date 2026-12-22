@@ -2,21 +2,38 @@
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Support | Arctic Paws Collective</title>
 <link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="v1.css">
-<!-- 2026-12-22: Restore the shared responsive header/logo sizing and clear the sponsorship anchor. -->
+<!-- 2026-12-22 v2: Responsive sponsorship layout, working PayPal donation link and removal of draft text. -->
 <link rel="stylesheet" href="nav-uniform.css?v=2">
 <style>
-  #sponsor { scroll-margin-top: 76px; }
+  #sponsor {
+    scroll-margin-top: 76px;
+    grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+  }
+  #sponsor > div { min-width: 0; }
+  #sponsor a { overflow-wrap: anywhere; }
+  #donate { scroll-margin-top: 76px; }
   @media (max-width: 900px) {
-    #sponsor { scroll-margin-top: 66px; }
+    #sponsor, #donate { scroll-margin-top: 66px; }
+    #sponsor {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 20px;
+      padding: 56px 22px;
+    }
+    #sponsor h2 {
+      font-size: clamp(1.8rem, 7vw, 2.35rem);
+      line-height: 1.15;
+      margin-bottom: 0;
+      overflow-wrap: anywhere;
+    }
+    #sponsor .lead {
+      font-size: 1.1rem;
+      line-height: 1.55;
+    }
+    #sponsor ul { padding-left: 24px; }
+    #donate h2 { font-size: clamp(1.8rem, 7vw, 2.35rem); }
   }
 </style>
 </head><body>
-
-<div class="review-banner">
-  <strong>ARCTIC PAWS COLLECTIVE · VERSION 1.0</strong>
-  <span>Internal Review Draft · August 2026</span>
-</div>
-
 
 <header class="site-header">
   <a class="brand" href="index.html" aria-label="Arctic Paws Collective home">
@@ -46,14 +63,14 @@
 <section class="section two-col" id="sponsor">
 <div><h2>Corporate Sponsorships</h2></div>
 <div>
-<p class="lead">We welcome partnerships with companies that value animal welfare, outdoor adventure, conservation, and education.</p>
+<p class="lead">We welcome sponsorships with companies that value animal welfare, outdoor adventure, conservation, and education.</p>
 <ul>
 <li>Logo placement on our website</li>
 <li>Recognition in videos and articles</li>
 <li>Collaborative campaigns</li>
 <li>Educational outreach opportunities</li>
 </ul>
-<p><strong>Email:</strong> partnerships@arcticpawscollective.org <em>(replace with your email before launch)</em></p>
+<p><strong>Email:</strong> <a href="mailto:contact@arcticpawscollective.com">contact@arcticpawscollective.com</a></p>
 </div>
 </section>
 
@@ -63,8 +80,7 @@
 <h2>Every contribution helps.</h2>
 </div>
 <p>Your donations help fund educational videos, interviews with mushers, canine welfare resources, and historical storytelling.</p>
-<p><strong>Future Donate Button:</strong> Link this page to PayPal Giving Fund, Stripe, Donorbox, or another donation platform.</p>
-<a class="button primary" href="#">Donate Securely (Coming Soon)</a>
+<a class="button primary" href="https://www.paypal.com/ncp/payment/D8ZE684YHHSGN" target="_blank" rel="noopener noreferrer">Donate Securely</a>
 </section>
 </main>
 <footer class="site-footer"><div><strong>Arctic Paws Collective</strong></div></footer>
