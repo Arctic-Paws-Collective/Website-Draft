@@ -9,12 +9,45 @@
 <link href="favicon.ico" rel="icon" type="image/x-icon"/>
 <link href="styles.css" rel="stylesheet"/>
 <link href="v1.css?v=9" rel="stylesheet"/>
-<link href="nav-uniform.css?v=2" rel="stylesheet"/></head>
+<link href="nav-uniform.css?v=2" rel="stylesheet"/>
+<!-- 2026-12-22: Mobile home-page Donate Now button outside the menu. -->
+<style>
+  .site-header .mobile-home-donate { display: none !important; }
+
+  @media (max-width: 900px) {
+    .site-header { gap: 12px !important; }
+    .site-header .site-nav a.donate-nav { display: none !important; }
+    .site-header .mobile-home-donate {
+      display: inline-flex !important;
+      align-items: center;
+      justify-content: center;
+      flex: 0 0 auto;
+      margin-left: auto;
+      min-height: 40px;
+      padding: 8px 14px;
+      border: 1px solid #9bdad3;
+      border-radius: 6px;
+      background: #9bdad3;
+      color: #061b24;
+      font: 800 0.88rem/1.2 Arial, Helvetica, sans-serif;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .site-header .mobile-home-donate:hover,
+    .site-header .mobile-home-donate:focus-visible {
+      background: #ffffff;
+      border-color: #ffffff;
+      color: #061b24;
+    }
+  }
+</style>
+</head>
 <body>
 <header class="site-header">
   <a aria-label="Arctic Paws Collective home" class="brand" href="index.html">
     <img class="brand-logo" src="assets/apc-logo.png" alt="Arctic Paws Collective logo">
   </a>
+  <a class="mobile-home-donate" href="https://www.paypal.com/ncp/payment/D8ZE684YHHSGN" target="_blank" rel="noopener noreferrer">Donate Now</a>
   <button aria-expanded="false" aria-label="Open menu" class="nav-toggle" type="button">☰</button>
   <nav aria-label="Primary navigation" class="site-nav">
     <a aria-current="page" class="active" href="index.html">Home</a>
